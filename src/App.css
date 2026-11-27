@@ -1,0 +1,176 @@
+
+/* App.css — shared application and learning-platform styles */
+
+/* Global sizing */
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Application shell */
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+
+/* Main lesson area */
+/* .main-content {
+  width: 100%;
+  min-width: 0;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 38px clamp(28px, 4vw, 64px) 48px;
+} */
+
+/* Lesson typography */
+/* .main-content h1,
+.topic-page h1 {
+  font-size: clamp(32px, 3vw, 40px);
+  line-height: 1.25;
+}
+
+.main-content h2,
+.topic-page h2 {
+  font-size: clamp(24px, 2.4vw, 30px);
+  line-height: 1.35;
+}
+
+.main-content p,
+.topic-page p {
+  font-size: 17px;
+  line-height: 1.8;
+} */
+
+/* Topic pages */
+.topic-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.topic-page h1 {
+  margin: 12px 0;
+  color: var(--text-heading, var(--text));
+}
+
+.topic-page .eyebrow {
+  color: var(--sage-dark);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Learning content panels */
+.welcome-panel {
+  min-height: 330px;
+  padding: clamp(28px, 5vw, 52px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: #FFFFFF;
+}
+
+.welcome-panel h1 {
+  margin: 20px 0 14px;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.welcome-panel > p {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Placeholder note */
+.placeholder-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 470px;
+  margin: 22px 0;
+  padding: 15px;
+  border: 1px solid #DFE8D9;
+  border-radius: 12px;
+  background: var(--soft-sage);
+  color: var(--sage-dark);
+  font-size: 14px;
+}
+
+/* Dark mode variables */
+.dark-mode {
+  --bg: #202A2E;
+  --surface: #293337;
+  --text: #F3F5F0;
+  --text-body: #D6DFD8;
+  --muted: #AAB7AF;
+  --border: #3D4945;
+  --soft-sage: #35483F;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Dark mode content */
+.dark-mode .welcome-panel {
+  background: #293337;
+  border-color: var(--border);
+}
+
+.dark-mode .placeholder-note {
+  background: var(--soft-sage);
+  border-color: var(--border);
+  color: #D5E8CE;
+}
+
+/* Large screens */
+@media (min-width: 1500px) {
+  .main-content {
+    padding-right: 60px;
+    padding-left: 60px;
+  }
+}
+
+/* Smaller desktop and tablets */
+@media (max-width: 1100px) {
+  .main-content {
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 760px) {
+  /* .workspace {
+    min-height: calc(100vh - 68px);
+  }
+
+  .main-content {
+    padding: 26px 18px 36px;
+  } */
+
+  .topic-page {
+    padding: 20px 4px;
+  }
+
+  .main-content h1,
+  .topic-page h1 {
+    font-size: 32px;
+  }
+
+  .main-content h2,
+  .topic-page h2 {
+    font-size: 25px;
+  }
+
+  .main-content p,
+  .topic-page p {
+    font-size: 16px;
+  }
+}
